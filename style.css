@@ -1,0 +1,565 @@
+@import url("https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@500;800&display=swap");
+
+body {
+  background: #0a0714;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+h1 span {
+  color: red;
+}
+
+input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 20px;
+}
+
+button {
+  background: #4a0f18;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c4141c;
+}
+
+#kinolar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.kino {
+  width: 160px;
+  cursor: pointer;
+}
+
+.kino:hover {
+  transform: scale(1.05);
+}
+
+.kino img {
+  width: 160px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+body {
+  background: linear-gradient(#35126b, #0a0714 500px) #0a0714;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px #ffffff;
+}
+
+input {
+  border: 2px solid #ffffff;
+  background: #2a0a10;
+  color: white;
+  font-size: 16px;
+}
+
+button.faol {
+  background: gold;
+  color: black;
+}
+
+#tasodifiy {
+  background: orangered;
+  font-size: 16px;
+}
+
+.kino {
+  position: relative;
+  background: #2a0a10;
+  border-radius: 12px;
+  padding-bottom: 5px;
+  transition: 0.3s;
+}
+
+.kino:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #ffffff;
+}
+
+.kino p {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 8px;
+}
+
+.yurak {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  margin: 0;
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.7);
+  font-size: 18px;
+}
+
+.yurak:hover {
+  background: red;
+}
+
+html {
+  background: #140206;
+}
+
+body {
+  background: none;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 50% 100%, #ffffff30, transparent 55%),
+    linear-gradient(#0b0306, #230810 55%, #4a0d18);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 14%;
+  z-index: -1;
+  background: linear-gradient(transparent, #ffffff2e);
+  pointer-events: none;
+}
+
+h1 {
+  text-shadow: 0 0 12px #ffffff88, 0 0 30px #ffffff44;
+}
+
+h1 span {
+  color: #ff3b4e;
+  text-shadow: 0 0 10px #ff3b4e, 0 0 30px #ff3b4e88;
+}
+
+button.faol {
+  background: #ff1f3d;
+  color: #000;
+}
+
+input {
+  border-color: #ff1f3d;
+  box-shadow: 0 0 12px #ff1f3d44;
+}
+
+#tasodifiy {
+  background: linear-gradient(90deg, #ff1f3d, #c4141c);
+}
+
+.kino {
+  background: #200509cc;
+  border: 1px solid #ff1f3d55;
+  box-shadow: 0 0 12px #ff1f3d22;
+}
+
+.kino:hover {
+  border-color: #ffffff;
+  box-shadow: 0 0 25px #ffffff88, 0 0 8px #ffffff;
+}
+
+.kino p {
+  margin: 0;
+  padding: 6px 8px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 2px solid #ff1f3d;
+  background: linear-gradient(#3a0a12, #1a0307);
+  box-shadow: 0 -4px 12px #ff1f3d33;
+}
+
+.kino:hover p {
+  border-top-color: #ffffff;
+  box-shadow: 0 -4px 12px #ffffff55;
+}
+
+body,
+button,
+input {
+  font-family: Manrope, Arial, sans-serif;
+}
+
+h1,
+.kino p {
+  font-family: "Russo One", Impact, sans-serif;
+  font-weight: 400;
+}
+
+.kino p {
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  line-height: 1.25;
+}
+
+button {
+  font-weight: 800;
+}
+
+#zarralar {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#zarralar span {
+  position: absolute;
+  top: -10px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #ffffffaa;
+  opacity: 0;
+  animation: uchish linear infinite;
+}
+
+@keyframes uchish {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.9;
+  }
+
+  90% {
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: translate(40px, 110vh);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #zarralar {
+    display: none;
+  }
+}
+
+#kirish {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at 50% 30%, #3a1a0aee, #07070bf5 70%);
+  backdrop-filter: blur(10px);
+}
+
+#kirish[hidden] {
+  display: none;
+}
+
+#kirish form {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 380px;
+  padding: 34px 28px 26px;
+  background: linear-gradient(160deg, #1a1a24, #0d0d12);
+  border: 1px solid #ff1f3d55;
+  border-top: 3px solid #ff1f3d;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px #000, 0 0 50px #ff1f3d33;
+}
+
+#kirish.tayyor form {
+  display: flex;
+}
+
+#kirish.tayyor #yuklanmoqda {
+  display: none;
+}
+
+#kirish .belgi {
+  text-align: center;
+  font-size: 42px;
+  line-height: 1;
+}
+
+#kirish h2 {
+  margin: 0;
+  text-align: center;
+  font-family: "Russo One", Impact, sans-serif;
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px #ff1f3d66;
+}
+
+#kirish h2 span {
+  color: #ff1f3d;
+}
+
+#kirish .shior {
+  margin: -6px 0 6px;
+  text-align: center;
+  color: #a79fc4;
+  font-size: 14px;
+}
+
+#kirish .rejim {
+  display: flex;
+  padding: 4px;
+  background: #08080c;
+  border-radius: 14px;
+}
+
+#kirish .rejim button {
+  flex: 1;
+  margin: 0;
+  padding: 10px;
+  background: none;
+  border: none;
+  border-radius: 10px;
+  color: #a79fc4;
+}
+
+#kirish .rejim button.faol {
+  background: #ff1f3d;
+  color: #000;
+}
+
+#kirish input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  font-size: 15px;
+  color: white;
+  background: #08080c;
+  border: 1px solid #2a2a36;
+  border-radius: 12px;
+  outline: none;
+}
+
+#kirish input:focus {
+  border-color: #ff1f3d;
+  box-shadow: 0 0 0 3px #ff1f3d33;
+}
+
+#kirish input[hidden] {
+  display: none;
+}
+
+.parolQator {
+  position: relative;
+}
+
+.parolQator input {
+  padding-right: 50px;
+}
+
+#kirish #korsat {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 8px 10px;
+  background: none;
+  border: none;
+  font-size: 18px;
+}
+
+#kirish #yuborish {
+  margin: 0;
+  padding: 14px;
+  font-size: 16px;
+  color: #000;
+  background: linear-gradient(90deg, #ff1f3d, #c4141c);
+  border: none;
+  border-radius: 12px;
+}
+
+#kirish #yuborish:hover {
+  filter: brightness(1.1);
+}
+
+#kirish #yuborish:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#kirish a {
+  text-align: center;
+  color: #a79fc4;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+#kirish a:hover {
+  color: #ff1f3d;
+}
+
+#xabar {
+  margin: 0;
+  min-height: 18px;
+  color: #ff8a7a;
+  font-size: 14px;
+  text-align: center;
+}
+
+#chiqish {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 50;
+  font-size: 13px;
+}
+
+h1 {
+  position: relative;
+  display: table;
+  margin: 0 auto 18px;
+  padding-top: 40px;
+  font-size: clamp(30px, 8vw, 56px);
+}
+
+h1::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -0.2em;
+  width: 1.1em;
+  height: 0.95em;
+  transform: rotate(-18deg);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100'%3E%3Cpath d='M12 74C18 34 52 8 92 18C84 32 96 54 110 72Z' fill='%23d6112b'/%3E%3Cpath d='M30 66C34 42 54 24 76 22C62 36 66 52 74 70Z' fill='%23ff3b4e' opacity='.5'/%3E%3Crect x='4' y='64' width='112' height='26' rx='13' fill='%23fff'/%3E%3Ccircle cx='96' cy='17' r='12' fill='%23fff'/%3E%3C/svg%3E") center / contain no-repeat;
+  filter: drop-shadow(0 3px 6px #0008);
+}
+
+#tanlov {
+  width: min(320px, 92vw);
+  padding: 24px 20px;
+  color: white;
+  text-align: center;
+  background: linear-gradient(160deg, #230810, #0b0306);
+  border: 1px solid #ff1f3d;
+  border-radius: 20px;
+  box-shadow: 0 0 50px #ff1f3d66;
+}
+
+#tanlov::backdrop {
+  background: #000c;
+  backdrop-filter: blur(4px);
+}
+
+#tanlovSarlavha {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#tanlovKarta {
+  width: 210px;
+  margin: 0 auto 18px;
+  overflow: hidden;
+  background: #230810;
+  border: 2px solid #ff1f3d;
+  border-radius: 14px;
+}
+
+#tanlovKarta img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: #4a0f18;
+}
+
+#tanlovKarta p {
+  margin: 0;
+  padding: 10px;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  background: linear-gradient(#3a0a12, #1a0307);
+}
+
+#tanlovKarta.aylanyapti {
+  filter: blur(1.5px) brightness(0.8);
+  transform: scale(0.96);
+}
+
+#tanlovKarta.chiqdi {
+  animation: chiqish 0.7s cubic-bezier(0.2, 1.4, 0.4, 1);
+  box-shadow: 0 0 35px #ff1f3d, 0 0 70px #ffffff55;
+}
+
+@keyframes chiqish {
+  0% {
+    transform: scale(0.5) rotate(-10deg);
+    opacity: 0;
+    filter: brightness(3);
+  }
+
+  60% {
+    transform: scale(1.12) rotate(3deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1) rotate(0);
+    filter: brightness(1);
+  }
+}
+
+#tanlovTugmalar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+#tanlovTugmalar[hidden] {
+  display: none;
+}
+
+#tanlovTugmalar button {
+  margin: 0;
+}
+
+#tanlovTreyler {
+  background: linear-gradient(90deg, #ff1f3d, #c4141c);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #tanlovKarta.chiqdi {
+    animation: none;
+  }
+}
